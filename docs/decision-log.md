@@ -38,3 +38,8 @@ Newest entries go at the bottom. Each entry has the decision, the options consid
 ### 2026-12-10: Announcements feed moved to Later
 **Decision:** A "latest update" note on the meeting page replaces the feed. **Assumption:** proposed and not objected to.
 **Reasoning:** It cuts build scope before January; reminders and the meeting page cover the need.
+
+### 2026-12-10: Link expiry, contact channel, anonymous suggestions
+**Decision:** Personal links stay valid until the next meeting. The MVP contacts members by phone number only; member profiles and other channels come later. The anonymous suggestion night will move into the app after the MVP, keeping today's process (anonymous suggestions, books arranged by month, the reveal after reading).
+**Options:** email as well as text in the MVP · digitize suggestions for this December.
+**Reasoning:** One channel keeps the build small, and phone numbers are already needed for sign-in. This year's suggestion night (Dec 13) is too soon, so the next chance is December 2027.

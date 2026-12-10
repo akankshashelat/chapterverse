@@ -44,11 +44,9 @@ If the build is ready by about Jan 10, January 31 becomes an early first run. *(
 - **Adoption:** members who aren't app-savvy ignore the link and fall back to Messenger.
 - **Two places to look:** the app has to be clearly where logistics live, or it adds friction.
 - **Organizer dependency:** the app prompts admins (poll, host); it doesn't wait for them.
-- **Forwarded personal links:** someone else could RSVP as a member. Accepted for MVP; links expire and admins can reissue them.
+- **Forwarded personal links:** someone else could RSVP as a member. Accepted for MVP; links expire after the next meeting and admins can reissue them.
 - **SMS cost and fraud:** reminders and one-time codes cost money per text and attract abuse, so they need rate limits and a spending cap.
 - **Market:** the clubs available for a pilot want community, not structure, so the product is unproven beyond the design partner.
 
 ## Open questions
-1. How long should a personal link stay valid? *(Assumption: until the next meeting.)*
-2. Does the anonymous book-suggestion night ever move into the app, with the "guess who suggested it" reveal?
-3. Will any member object to texts and need email instead?
+1. Assumptions still unconfirmed: the day-of reminder at exactly 9:30am; admins are asked to pick a go-to place if no host 10 days out; the January result doesn't count against targets.
