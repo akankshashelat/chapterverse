@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 ## Project summary
-Chapterverse is a mobile-friendly web app that takes book club logistics out of the group chat: meeting schedule and RSVP, venue/activity polls, host sign-up, a yearly reading plan, reminders, and calendar sync. It is a portfolio project run like a mini startup. The design partner is the founder's 12-person club, and the first real test is the January 2027 meeting. Real-time chat is intentionally out of scope; Messenger stays for friend conversation.
+Chapterverse is a mobile-friendly web app that takes book club logistics out of the group chat: meeting schedule and RSVP, venue/activity polls, host sign-up, a yearly reading plan, reminders, and calendar sync. It is a portfolio project run like a mini startup. The design partner is the founder's 12-person club. The first meeting run in the app is Jan 31, 2027 if the build is ready by about Jan 10, otherwise Feb 28. Success is measured by the end of April 2027. Real-time chat is intentionally out of scope; Messenger stays for friend conversation.
 
 **Status:** Planning only. No code has been written, and the tech stack is still undecided.
 
@@ -11,7 +11,7 @@ Chapterverse is a mobile-friendly web app that takes book club logistics out of 
 - `docs/decision-log.md`: dated decisions with the options considered and the reasoning. Add an entry for every scope or architecture decision.
 
 ## Domain sketch (from the founder, not final)
-`Bookclub` has: members, admin(s), a meeting cadence, a reading plan (book of the month), and meetings generated from the cadence. Each meeting has a date, venue, activity, host, RSVPs, and a venue/activity poll.
+`Bookclub` has: members, admin(s), a meeting cadence, a reading plan (book of the month), and meetings generated from the cadence. Each meeting has a date and time, venue, activity, host, RSVPs, and a venue/activity poll. The club also has saved go-to places. Members open the app through personal links that land on the Book of the Month page.
 
 ## Working agreements
 - **Plan before implementing.** Propose an approach and get agreement before writing code for any feature.
