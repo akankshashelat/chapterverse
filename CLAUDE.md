@@ -8,6 +8,7 @@ Chapterverse is a mobile-friendly web app that takes book club logistics out of 
 ## Docs
 - `docs/PRD.md`: problem, users, jobs to be done, goals/non-goals, metrics, risks, open questions
 - `docs/MVP-scope.md`: must-have vs. later vs. cut
+- `docs/build-plan.md`: proposed stack, data model, and schedule for MVP steps 1–4
 - `docs/decision-log.md`: dated decisions with the options considered and the reasoning. Add an entry for every scope or architecture decision.
 
 ## Domain sketch (from the founder, not final)
