@@ -1,6 +1,6 @@
 # Build Plan: MVP steps 1–4
 
-_Status: **Proposed**, not yet approved · 2026-12-10 · Target: usable by about Jan 10, 2027_
+_Status: **Approved** 2026-12-10 (time zone still to confirm) · Target: usable by about Jan 10, 2027_
 
 ## Recommended stack
 | Layer | Choice | Why |
@@ -8,7 +8,7 @@ _Status: **Proposed**, not yet approved · 2026-12-10 · Target: usable by about
 | App | Next.js + TypeScript, mobile-first | One codebase for pages and server logic; a common, readable stack for a portfolio. |
 | Hosting | Vercel | Free tier, preview links for each change, built-in scheduled jobs. |
 | Database | Postgres (Neon or Supabase, free tier) + Drizzle ORM | The data is relational (club → meetings → RSVPs). |
-| Texts | Twilio: Verify for one-time codes, Messaging for reminders | Verify has built-in fraud protection; one vendor for all texts. |
+| Texts | Twilio: Verify for one-time codes; a verified toll-free number for reminders | Verify sends from Twilio's own registered senders, so sign-in codes don't wait on our registration. Toll-free is the sender Twilio recommends for Canada. |
 | Calendar | Generated .ics files | Works with every calendar app, no integrations needed. |
 | Tests | Vitest (logic), Playwright (link → RSVP flow) | Tests are required once code exists (see CLAUDE.md). |
 
@@ -37,17 +37,19 @@ _Status: **Proposed**, not yet approved · 2026-12-10 · Target: usable by about
 | Dec 11–17 | **Start SMS registration on day 1.** Project setup, data model, meeting dates generated from the cadence (with tests), seed your club. |
 | Dec 18–24 | Book of the Month page, personal links, sign-in that stays, RSVP, calendar files and feed. |
 | Dec 28–Jan 3 | Text reminders, phone + code sign-in, scheduled job, admin screen for dates and update notes. |
-| Jan 4–10 | Poll, host sign-up, go-to places, reading plan entry. You and another admin test it end to end. |
+| Jan 4–10 | Poll, host sign-up, go-to places, reading plan entry. You test it end to end. A second admin joins after the build is done. |
 | ~Jan 10–17 | Send January links. The poll for February opens mid-January. |
 
 **What gives if we're late:** reading plan entry becomes a seed script (no admin screen), and phone + code sign-in is admins-only. If the poll or host sign-up isn't ready by Jan 10, January runs on Partiful, as already decided.
 
 ## Biggest risk: getting approved to send texts
-US carriers require app-to-person SMS registration before an app can text people at scale. Approval can take days to weeks, and unregistered texts get blocked. This is on the critical path for Jan 10. Costs for 12 members are small: registration fees plus well under $5/month in texts _(approximate; to verify)_. Members must agree to receive texts, so the first text is a welcome message with an opt-out ("STOP").
+All members have Canadian numbers. Canadian carriers heavily filter or block app-sent texts from unregistered numbers. Twilio recommends a **verified toll-free number** or a short code; we'll use toll-free. Verification can take days to weeks, so it has to be submitted this week. It's on the critical path for reminders, but sign-in codes don't depend on it. Under Canada's anti-spam law (CASL), members must give express consent, and every text needs to identify the sender and offer an opt-out ("STOP"). The first text is a welcome message that does this. _Assumption: the exact verification requirements and costs still need checking in Twilio's console._
 
-## Decisions needed from you
-1. **Country:** are all member phone numbers in the US? This decides the SMS registration.
-2. **Budget:** is about $20–50 one-time plus a few dollars a month for texts and hosting okay? _(Estimate, to verify.)_
-3. **Stack:** okay with the recommendation, or do you have preferences (e.g. a stack you want to show on your portfolio)?
-4. **Test partner:** which other admin will test it with you during Jan 4–10?
-5. **Twilio account:** the SMS registration has to be in your name (or your business's), so you'll need to create the account and submit it yourself.
+## Decisions (2026-12-10)
+- Members are in **Canada**; reminders come from a verified toll-free number.
+- **Budget** of about $20–50 one-time plus a few dollars a month: approved.
+- **Stack** approved as recommended.
+- **Testing:** the founder tests alone; a second admin joins after the build.
+- **Twilio account** is in the founder's name; the founder submits the verification.
+- **Real member data never goes in git.** Development uses fake seed data; real members are entered through the admin screen.
+- _Open:_ the club's city/time zone. _Assumption:_ America/Toronto.

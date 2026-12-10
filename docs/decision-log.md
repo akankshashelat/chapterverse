@@ -43,3 +43,8 @@ Newest entries go at the bottom. Each entry has the decision, the options consid
 **Decision:** Personal links stay valid until the next meeting. The MVP contacts members by phone number only; member profiles and other channels come later. The anonymous suggestion night will move into the app after the MVP, keeping today's process (anonymous suggestions, books arranged by month, the reveal after reading).
 **Options:** email as well as text in the MVP · digitize suggestions for this December.
 **Reasoning:** One channel keeps the build small, and phone numbers are already needed for sign-in. This year's suggestion night (Dec 13) is too soon, so the next chance is December 2027.
+
+### 2026-12-10: Build stack and texting setup for Canada
+**Decision:** Next.js + TypeScript on Vercel, Postgres + Drizzle, Vitest + Playwright. Twilio Verify for sign-in codes and a verified toll-free number for reminders. The Twilio account and verification are in the founder's name. Real member data never goes in git.
+**Options:** unregistered Canadian long code · toll-free number · short code (costly and slow) · email instead of texts (rejected earlier).
+**Reasoning:** All members have Canadian numbers, and carriers filter texts from unregistered long codes. Toll-free verification is the practical route for 12 members. Verify sends codes from Twilio's own senders, so sign-in doesn't wait on our verification. CASL requires consent, identifying the sender, and an opt-out.

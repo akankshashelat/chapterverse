@@ -3,7 +3,9 @@
 ## Project summary
 Chapterverse is a mobile-friendly web app that takes book club logistics out of the group chat: meeting schedule and RSVP, venue/activity polls, host sign-up, a yearly reading plan, reminders, and calendar sync. It is a portfolio project run like a mini startup. The design partner is the founder's 12-person club. The first meeting run in the app is Jan 31, 2027 if the build is ready by about Jan 10, otherwise Feb 28. Success is measured by the end of April 2027. Real-time chat is intentionally out of scope; Messenger stays for friend conversation.
 
-**Status:** Planning only. No code has been written, and the tech stack is still undecided.
+**Status:** Build plan approved (`docs/build-plan.md`); no code yet. Stack: Next.js + TypeScript on Vercel, Postgres + Drizzle, Twilio (Verify + toll-free number), Vitest + Playwright.
+
+**Never commit secrets or real member data** (names, phone numbers). Use fake seed data.
 
 ## Docs
 - `docs/PRD.md`: problem, users, jobs to be done, goals/non-goals, metrics, risks, open questions
